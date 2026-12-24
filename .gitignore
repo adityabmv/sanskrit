@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editors / OS cruft
+.vscode/
+.idea/
+*.swp
+
+# Node (only if you add a build step later)
+node_modules/
+dist/

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Indra&middot;Varuni</title>
+<meta name="robots" content="noindex">
+<!-- NOTE: these paths are absolute because GitHub serves this page for *any* missing
+     URL under the site root. If you rename the repository or publish to a custom
+     domain, update "/indra-varuni" below (and in the "back home" link). -->
+<link rel="icon" href="/indra-varuni/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/indra-varuni/assets/css/styles.css">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('iv-theme');
+      var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  })();
+</script>
+<style>
+  /* This page needs no site chrome, so it overrides the layout a little. */
+  .nf-wrap {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: var(--gutter);
+    position: relative;
+    overflow: hidden;
+  }
+  .nf-wrap::before {
+    content: "";
+    position: absolute;
+    inset: -20% -10% auto -10%;
+    height: 700px;
+    background:
+      radial-gradient(600px 400px at 30% 30%, rgba(124, 140, 255, 0.22), transparent 65%),
+      radial-gradient(520px 380px at 72% 20%, rgba(56, 224, 208, 0.16), transparent 65%);
+    filter: blur(24px);
+    pointer-events: none;
+  }
+  .nf-card {
+    position: relative;
+    max-width: 520px;
+    padding: 44px 36px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--surface-solid);
+    text-align: center;
+    box-shadow: var(--shadow-lg);
+  }
+  .nf-code {
+    margin: 0 0 8px;
+    font-family: var(--font-mono);
+    font-size: 3.4rem;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .nf-card h1 {
+    margin: 0 0 12px;
+    font-size: 1.4rem;
+  }
+  .nf-card p {
+    margin: 0 0 26px;
+    color: var(--text-muted);
+  }
+</style>
+</head>
+<body>
+  <div class="nf-wrap">
+    <div class="nf-card">
+      <p class="nf-code">404</p>
+      <h1>This page doesn't exist</h1>
+      <p>The link may be broken, or the page may have been moved. Nothing here but water and sky.</p>
+      <a class="btn btn-primary" href="/indra-varuni/">Back to the homepage</a>
+    </div>
+  </div>
+</body>
+</html>
